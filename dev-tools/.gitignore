@@ -1,0 +1,39 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editor metadata
+.vscode/
+.idea/
+*.code-workspace
+
+# Test and cache artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+
+# Local OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local logs and scratch files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# User-local runtime state
+info_session/test.txt
