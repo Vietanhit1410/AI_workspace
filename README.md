@@ -4,6 +4,11 @@ Thư mục `AI` hiện chứa hai dự án con:
 
 - `ai-agent-pipeline/`: pipeline Python theo kiểu agent, nhận yêu cầu đầu vào và sinh ra bộ tài liệu phân tích theo từng bước.
 - `dev-tools/`: bộ tiện ích hỗ trợ test Docker, quản lý thư mục làm việc và các thao tác phụ trợ cho môi trường phát triển.
+- `hivemind-multi-agent-rag/`: hệ thống multi-agent local LLM kết hợp RAG, chain orchestration và Chainlit.
+
+## Dự án nổi bật
+
+- `hivemind-multi-agent-rag/`: nghiên cứu Local LLM với Ollama, RAG, Tool Calling bằng Python và chạy kiểm thử trong Docker.
 
 ## Mục tiêu tổ chức
 

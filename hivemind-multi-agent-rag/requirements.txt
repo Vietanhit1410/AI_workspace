@@ -1,0 +1,14 @@
+langchain
+langchain_openai
+langgraph~=1.0.4
+chromadb
+python-dotenv~=1.2.1
+chainlit~=2.9.3
+tavily-python
+langchain-community
+langchain-groq
+langchain-core~=1.1.1
+langchain-openai~=1.1.0
+pydantic~=2.12.5
+langchain-ollama
+langchain-chroma
